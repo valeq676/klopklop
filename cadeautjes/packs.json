@@ -1,0 +1,29 @@
+{
+	"number": 1797967530,
+	"packs": [
+		{
+			"id": "christmas_home",
+			"needs": "0.11.0",
+			"sha256": "896342d5a5b1edb95a2611ae99a65076cf5a4088bf5a166106e7d255ad43d1fd",
+			"start": "2026-12-24"
+		},
+		{
+			"id": "christmas_dinner",
+			"needs": "0.11.0",
+			"sha256": "06f1d7a844f6fb4348bec269805c2bd031dddac9214ccf57a461b3833075c114",
+			"start": "2026-12-25"
+		},
+		{
+			"id": "new_year",
+			"needs": "0.11.0",
+			"sha256": "31890bc2af0619c2edcc218cb22bd2a8d4698fccb7827ab09362f1d8462931ba",
+			"start": "2026-12-31"
+		},
+		{
+			"id": "winter_outside",
+			"needs": "0.11.0",
+			"sha256": "5352837e963d4e95e088c4145c2b4a8c08145e141ee5c86ac783c1b8f9528b30",
+			"start": "2027-01-08"
+		}
+	]
+}
