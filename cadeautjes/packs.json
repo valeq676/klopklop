@@ -1,5 +1,10 @@
 {
-	"number": 1797967530,
+	"lock": {
+		"check": "e195271ae3b813d7739877dba1697e5be7cb7207a372c69e101b0b2fdb022b81",
+		"rounds": 600000,
+		"salt": "89f7256e779a533e4f7d8fce39dddd5a"
+	},
+	"number": 1797974452,
 	"packs": [
 		{
 			"id": "christmas_home",
@@ -24,6 +29,38 @@
 			"needs": "0.11.0",
 			"sha256": "5352837e963d4e95e088c4145c2b4a8c08145e141ee5c86ac783c1b8f9528b30",
 			"start": "2027-01-08"
+		},
+		{
+			"id": "family_hair",
+			"inside": "91c5c60fd0dcef2227d77283e43f378c9bbcab0cd36a1c0ffac25d49759a4fa4",
+			"locked": true,
+			"needs": "0.14.0",
+			"sha256": "cb1de094f68a1ee95232e859ab829d2186ee633de7dd34145e9d9433ebdc0926",
+			"start": "2026-12-22"
+		},
+		{
+			"id": "family_clothes",
+			"inside": "c831d54013087d0efca18ab308abd77973b565ccc22d4d3a117c1649776397ca",
+			"locked": true,
+			"needs": "0.14.0",
+			"sha256": "5d83495ef89041827ceb07d08b400078e3d1e03195811e3f7e79f3fb33755a92",
+			"start": "2026-12-22"
+		},
+		{
+			"id": "family_heroes",
+			"inside": "07fb23a8d4d746f8b35502ad801c1608fd88892fff0bdfae9477e9c151a5ff1a",
+			"locked": true,
+			"needs": "0.14.0",
+			"sha256": "032e3ad23b828f08173d16b442f7f64261649d144d7cf8d6cec1fa3b1937b65d",
+			"start": "2026-12-22"
+		},
+		{
+			"id": "family_magic",
+			"inside": "210c8efed34848b6dad12d9a10dead1dfe1f8e419416fbba4dbffd9172d674fa",
+			"locked": true,
+			"needs": "0.14.0",
+			"sha256": "07261f9f97c1083710a9aa4ce6f360a52d3802e78731ccfb785399eeb36cfb03",
+			"start": "2026-12-22"
 		}
 	]
 }
