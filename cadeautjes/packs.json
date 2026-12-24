@@ -1,10 +1,10 @@
 {
 	"lock": {
 		"check": "e195271ae3b813d7739877dba1697e5be7cb7207a372c69e101b0b2fdb022b81",
-		"rounds": 600000,
+		"rounds": 600000.0,
 		"salt": "89f7256e779a533e4f7d8fce39dddd5a"
 	},
-	"number": 1797974452,
+	"number": 1798139144,
 	"packs": [
 		{
 			"id": "christmas_home",
@@ -61,6 +61,12 @@
 			"needs": "0.14.0",
 			"sha256": "07261f9f97c1083710a9aa4ce6f360a52d3802e78731ccfb785399eeb36cfb03",
 			"start": "2026-12-22"
+		},
+		{
+			"id": "base_home",
+			"needs": "0.19.2",
+			"sha256": "b1dc56bc61212e860cccf01abf3dc9d90a58930f1a6ec6c589843fe3b64e1d40",
+			"start": "2026-12-24"
 		}
 	]
 }
