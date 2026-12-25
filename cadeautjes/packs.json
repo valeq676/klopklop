@@ -4,7 +4,7 @@
 		"rounds": 600000.0,
 		"salt": "89f7256e779a533e4f7d8fce39dddd5a"
 	},
-	"number": 1798139144,
+	"number": 1798237773,
 	"packs": [
 		{
 			"id": "christmas_home",
@@ -67,6 +67,12 @@
 			"needs": "0.19.2",
 			"sha256": "b1dc56bc61212e860cccf01abf3dc9d90a58930f1a6ec6c589843fe3b64e1d40",
 			"start": "2026-12-24"
+		},
+		{
+			"id": "cosy_home",
+			"needs": "0.19.2",
+			"sha256": "c49a2a33b396de40aafba295d8db9e54b5c664172eb277eae2bb68232d0257e0",
+			"start": "2026-12-26"
 		}
 	]
 }
