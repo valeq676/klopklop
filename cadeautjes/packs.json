@@ -4,7 +4,7 @@
 		"rounds": 600000.0,
 		"salt": "89f7256e779a533e4f7d8fce39dddd5a"
 	},
-	"number": 1798296522,
+	"number": 1798298130,
 	"packs": [
 		{
 			"id": "christmas_home",
@@ -77,32 +77,32 @@
 		{
 			"id": "spa_home",
 			"needs": "0.19.2",
-			"sha256": "8858a1d6e8a7b37d739871e8f8b4faf539ed89d948f883742431c144ffcbfd23",
-			"start": "2027-01-01"
+			"sha256": "36b0053b603faac3005468fa25b2fd57c519fb5d2cf1a5efaacf1e47566d9247",
+			"start": "2026-12-27"
 		},
 		{
 			"id": "garden_home",
 			"needs": "0.19.2",
-			"sha256": "3aba530583fa1e0f550591be761d6629a200980cc72b1e10500e798aa63f89c0",
-			"start": "2027-01-15"
+			"sha256": "432ac82045fff184e03e4f29248006fdc1f8e06efb552a09e3f0649a58dde4f2",
+			"start": "2026-12-28"
 		},
 		{
 			"id": "dream_home",
 			"needs": "0.19.2",
-			"sha256": "63fcd2ec9deedf12f751284751d57cb2e670373169b4f105fceb5fb85d0d2abd",
-			"start": "2027-01-22"
+			"sha256": "cb856a429c79286dfa570c804626612c832342aa275fd2fa7202b5a593bf0c16",
+			"start": "2026-12-29"
 		},
 		{
 			"id": "bake_home",
 			"needs": "0.19.2",
-			"sha256": "fc5441e13a7339c9a583764da62eed0ef4ee45b9ec44080882b496bfbf6d845c",
-			"start": "2027-01-29"
+			"sha256": "d1cf3987aebcd4fdd4ca487b01ceae934ccdb217dfab96ad573286ab91b37d29",
+			"start": "2026-12-30"
 		},
 		{
 			"id": "play_home",
 			"needs": "0.19.2",
-			"sha256": "6b6952082003bb1274861e0ffc2e76fa3bb2efbb77dd4d5c11ec0f4a3b905c05",
-			"start": "2027-02-05"
+			"sha256": "32d1939e1970efe10e4bb1276f03afb3ace18fc352ce61d2c9f7aa2770e2616f",
+			"start": "2026-12-31"
 		}
 	]
 }
