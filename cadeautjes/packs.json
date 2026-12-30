@@ -4,7 +4,7 @@
 		"rounds": 600000.0,
 		"salt": "89f7256e779a533e4f7d8fce39dddd5a"
 	},
-	"number": 1798414783,
+	"number": 1798672939,
 	"packs": [
 		{
 			"id": "bake_home",
@@ -103,6 +103,36 @@
 			"needs": "0.11.0",
 			"sha256": "f3963d432d8d4972dd11cdd8ae68aa9940ad18d34bc5f0c9763942d79792231d",
 			"start": "2027-01-08"
+		},
+		{
+			"id": "beauty_box",
+			"needs": "0.19.2",
+			"sha256": "2f09e6ad3635252b6cab6a578355b633d44e28e03c0c1d8730b35a4981d991dc",
+			"start": "2026-12-31"
+		},
+		{
+			"id": "music_home",
+			"needs": "0.19.2",
+			"sha256": "21dbfff87f84403c7eac403054acf1881e0827e04fda119f7b75ddcbe5a74be4",
+			"start": "2027-01-01"
+		},
+		{
+			"id": "care_home",
+			"needs": "0.19.2",
+			"sha256": "85a37b6ff70194501a6618c78dfb004348dd3e340bbdd9967ca787f4bde2e3a8",
+			"start": "2027-01-01"
+		},
+		{
+			"id": "new_wardrobe",
+			"needs": "0.19.2",
+			"sha256": "84f336fd1df9b819a62d6e3fd8d53a116554451b5c37652a7d657f3d0bf9f162",
+			"start": "2027-01-01"
+		},
+		{
+			"id": "pets_club",
+			"needs": "0.19.2",
+			"sha256": "5853b4156986fd0a847a3221982cb8c526bc3ad92326e5d17f8693ded7915771",
+			"start": "2027-01-01"
 		}
 	]
 }
